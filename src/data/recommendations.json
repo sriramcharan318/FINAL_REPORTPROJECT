@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "title": "Modular Kitchen",
+    "description": "Upgrade your kitchen with modern modular fittings and smart storage solutions.",
+    "cost": "₹1.5 – ₹3 Lakhs",
+    "image": "https://images.pexels.com/photos/2724748/pexels-photo-2724748.jpeg"
+  },
+  {
+    "id": 2,
+    "title": "Smart Lighting",
+    "description": "Install energy-efficient smart LED lighting with automated controls.",
+    "cost": "₹15,000 – ₹40,000",
+    "image": "https://goldenwayelectricals.com/wp-content/uploads/2024/08/Smart-Lighting-System-980x564.webp",
+    "link": "https://goldenwayelectricals.com/how-to-create-a-smart-lighting-system-for-your-home/"
+  },
+  {
+    "id": 3,
+    "title": "Solar Panels",
+    "description": "Add rooftop solar panels to save energy and reduce electricity bills.",
+    "cost": "₹80,000 – ₹1.5 Lakhs",
+    "image": "https://images.pexels.com/photos/2800832/pexels-photo-2800832.jpeg"
+  },
+  {
+    "id": 4,
+    "title": "Fresh Paint",
+    "description": "Repaint interiors and exteriors with vibrant, long-lasting colors.",
+    "cost": "₹50,000 – ₹1 Lakh",
+    "image": "https://images.pexels.com/photos/209274/pexels-photo-209274.jpeg"
+  },
+  {
+    "id": 5,
+    "title": "Balcony Garden",
+    "description": "Create a refreshing mini garden in your balcony with plants and decor.",
+    "cost": "₹20,000 – ₹50,000",
+    "image": "https://images.pexels.com/photos/7656745/pexels-photo-7656745.jpeg"
+  },
+  {
+    "id": 6,
+    "title": "Bathroom Renovation",
+    "description": "Modern bathroom fittings with water-efficient fixtures.",
+    "cost": "₹1 – ₹2 Lakhs",
+    "image": "https://images.pexels.com/photos/6489663/pexels-photo-6489663.jpeg"
+  },
+  {
+    "id": 7,
+    "title": "Floor Tiles Upgrade",
+    "description": "Replace old flooring with contemporary tiles or wooden finish.",
+    "cost": "₹60,000 – ₹1.2 Lakhs",
+    "image": "https://images.pexels.com/photos/6969774/pexels-photo-6969774.jpeg"
+  },
+  {
+    "id": 8,
+    "title": "Security System",
+    "description": "Install CCTV cameras and smart door locks for enhanced security.",
+    "cost": "₹25,000 – ₹80,000",
+    "image": "https://images.pexels.com/photos/5380643/pexels-photo-5380643.jpeg"
+  }
+]
